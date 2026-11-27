@@ -22,8 +22,7 @@ export const site = {
     "Construyo experiencias web modernas, rápidas y accesibles con tecnologías actuales y las mejores prácticas de administración de sistemas.",
 
   // ---- Foto de perfil ----
-  // Sustituye este archivo por tu foto real (mismo nombre o actualiza la ruta).
-  avatar: "/images/avatar.svg",
+  avatar: "/images/foto_perfil.png",
 
   // ---- Enlaces sociales ----
   github: "https://github.com/SLB27",
