@@ -81,15 +81,15 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/SLB27/Peluqueria_Landing_Page",
     demoUrl: "https://pepapeluqueria.com",
   },
-  // {
-  //   title: "Proyecto 2",
-  //   description:
-  //     "Breve descripción de tu proyecto: qué problema resuelve y qué tecnologías utilizaste para construirlo.",
-  //   image: "/images/projects/proyecto-2.svg",
-  //   tags: ["React", "Node.js", "MongoDB"],
-  //   repoUrl: "#",
-  //   demoUrl: "#",
-  // },
+  {
+    title: "Mi Portafolio Personal",
+    description:
+      "Portfolio web personal que muestra mis habilidades, proyectos y experiencia. Construido con Astro para un rendimiento óptimo y un diseño moderno.",
+    image: "/images/projects/proyecto-2.svg",
+    tags: ["Astro", "TypeScript"],
+    repoUrl: "https://github.com/SLB27/Portfolio",
+    demoUrl: "#",
+  },
   // {
   //   title: "Proyecto 3",
   //   description:
