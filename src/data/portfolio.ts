@@ -22,8 +22,7 @@ export const site = {
     "Construyo experiencias web modernas, rápidas y accesibles con tecnologías actuales y las mejores prácticas de administración de sistemas.",
 
   // ---- Foto de perfil ----
-  // Sustituye este archivo por tu foto real (mismo nombre o actualiza la ruta).
-  avatar: "/images/avatar.svg",
+  avatar: "/images/foto_perfil.png",
 
   // ---- Enlaces sociales ----
   github: "https://github.com/SLB27",
@@ -82,15 +81,15 @@ export const projects: Project[] = [
     repoUrl: "https://github.com/SLB27/Peluqueria_Landing_Page",
     demoUrl: "https://pepapeluqueria.com",
   },
-  // {
-  //   title: "Proyecto 2",
-  //   description:
-  //     "Breve descripción de tu proyecto: qué problema resuelve y qué tecnologías utilizaste para construirlo.",
-  //   image: "/images/projects/proyecto-2.svg",
-  //   tags: ["React", "Node.js", "MongoDB"],
-  //   repoUrl: "#",
-  //   demoUrl: "#",
-  // },
+  {
+    title: "Mi Portafolio Personal",
+    description:
+      "Portfolio web personal que muestra mis habilidades, proyectos y experiencia. Construido con Astro para un rendimiento óptimo y un diseño moderno.",
+    image: "/images/projects/proyecto-2.svg",
+    tags: ["Astro", "TypeScript"],
+    repoUrl: "https://github.com/SLB27/Portfolio",
+    demoUrl: "#",
+  },
   // {
   //   title: "Proyecto 3",
   //   description:
