@@ -13,6 +13,6 @@
     "stop": "astro dev stop"
   },
   "dependencies": {
-    "astro": "^7.1.3"
+    "astro": "^7.5.1"
   }
 }
